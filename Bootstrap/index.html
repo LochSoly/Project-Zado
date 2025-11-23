@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    *{
+        padding:0;
+        margin:0;
+        box-sizing: border-box;
+    }
+    body{
+        display: flex;
+        justify-content: center;
+    }
+    .containner {
+        width: 100%;
+        height: 100vh;
+        display: grid;
+        gap: 20px;
+        grid-template-columns: auto auto auto auto; 
+        background: linear-gradient(90deg,rgba(42, 123, 155, 1) 16%, rgba(87, 199, 133, 1) 50%, rgba(237, 221, 83, 1) 100%);
+    }
+
+    .man1,
+    .man2,
+    .man3,
+    .man4 {
+        height: 50%;
+        background-color: aqua;
+    }
+    .man2 {
+        
+        background-color: blueviolet;
+    }
+    .man3 {
+        background-color: rgb(red, green, blue)
+    }
+    .man4 {
+        background-color: rgb(255, 192, 203);
+    }       
+</style>
+<body>
+    <div class="containner">
+        <div class="man1"></div>
+        <div class="man2"></div>
+        <div class="man3"></div>
+        <div class="man4"></div>
+    
+    </div>
+</body>
+</html>

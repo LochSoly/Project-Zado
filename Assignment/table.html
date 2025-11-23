@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="km">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="description" content="ប្រវត្តិរូបសង្ខេប — CV ខ្លីៗ រួមមាន ជំនាញ បទពិសោធន៍ និងទំនាក់ទំនង" />
+    <title> សង្ខេប / CV</title>
+
+    <!-- Google Fonts for Khmer -->
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+Khmer:wght@400;700;800&family=Noto+Sans+Khmer:wght@400;700&display=swap" rel="stylesheet">
+
+    <style>
+        :root{
+            --page-bg: #fff;
+            --accent: #b30000;
+            --text: #111;
+            --muted: #444;
+            --container-w: 900px;
+            --table-border: #4a4a4a;
+        }
+
+        html, body {
+            height: 100%;
+            margin: 0;
+            font-family: "Noto Sans Khmer", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+            color: var(--text);
+            background: var(--page-bg);
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+
+        /* outer red border */
+        body::before{
+            content: "";
+            position: fixed;
+            inset: 8px;
+            border: 4px solid var(--accent);
+            pointer-events: none;
+            box-sizing: border-box;
+        }
+
+        .page {
+            max-width: var(--container-w);
+            margin: 36px auto;
+            padding: 32px;
+            background: white;
+        }
+
+        header h1 {
+            font-family: "Noto Serif Khmer", "Noto Sans Khmer", serif;
+            font-weight: 800;
+            font-size: 56px;
+            line-height: 0.95;
+            margin: 0 0 8px 0;
+            letter-spacing: -1px;
+        }
+
+        header p.sub {
+            margin: 0 0 28px 0;
+            color: var(--muted);
+            font-size: 18px;
+        }
+
+        .section-title {
+            font-family: "Noto Serif Khmer", serif;
+            font-weight: 700;
+            font-size: 34px;
+            margin: 36px 0 12px 0;
+        }
+
+        ul.skills {
+            margin: 0 0 12px 26px;
+            padding: 0;
+            font-size: 18px;
+            color: var(--text);
+        }
+        ul.skills li { margin: 8px 0; }
+        ul.skills li code {
+            font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, "Roboto Mono", monospace;
+            font-size: 15px;
+            background: rgba(0,0,0,0.02);
+            padding: 2px 6px;
+            border-radius: 4px;
+        }
+
+        /* Experience table */
+        .exp-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 8px;
+        }
+        .exp-table th, .exp-table td {
+            border: 2px solid var(--table-border);
+            padding: 14px;
+            text-align: center;
+            font-size: 16px;
+        }
+        .exp-table thead th {
+            background: #f5f5f5;
+            font-weight: 700;
+        }
+        .exp-table caption {
+            caption-side: top;
+            text-align: left;
+            font-weight: 700;
+            margin-bottom: 8px;
+            font-size: 18px;
+        }
+
+        /* Contact form */
+        .contact {
+            margin-top: 28px;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+            align-items: center;
+        }
+        .field {
+            display: flex;
+            gap: 8px;
+            align-items: center;
+        }
+        .field label {
+            min-width: 80px;
+            font-weight: 600;
+            font-size: 16px;
+        }
+        .field input[type="text"],
+        .field input[type="email"] {
+            border: 1px solid #999;
+            padding: 8px 10px;
+            font-size: 15px;
+            border-radius: 4px;
+            min-width: 260px;
+        }
+        .contact button {
+            padding: 8px 10px;
+            font-size: 15px;
+            border-radius: 4px;
+            border: 1px solid #777;
+            background: #f2f2f2;
+            cursor: pointer;
+        }
+
+        /* Responsive adjustments */
+        @media (max-width: 720px){
+            :root{ --container-w: 92vw; }
+            header h1 { font-size: 40px; }
+            .section-title { font-size: 26px; }
+            .exp-table th, .exp-table td { font-size: 14px; padding: 10px; }
+            .contact { flex-direction: column; align-items: flex-start; }
+            .field { width: 100%; flex-direction: column; align-items: stretch; }
+            .field label { min-width: 0; }
+            .field input { min-width: 100%; }
+        }
+
+        /* Print-friendly */
+        @media print {
+            body::before { display: none; }
+            .page { box-shadow: none; margin: 0; padding: 12mm; }
+        }
+    </style>
+</head>
+<body>
+    <main class="page">
+        <header>
+            <h1>ប្រវត្តិរូបសង្ខេប</h1>
+            <h5 p class="sub">សួស្ដី! ខ្ញុំបាទឈ្មោះ ឡុច សូលី, ខ្ញុំមានចំណាប់អារម្មណ៍ក្នុងការសិក្សាមុខវិជ្ជាព័ត៌មានវិទ្យា និងការសហការជាក្រុម។</h5></p>
+        </header>
+
+        <section aria-labelledby="skills-title">
+            <h2 id="skills-title" class="section-title">ជំនាញ</h2>
+            <ul class="skills" aria-label="list of skills">
+                <li><code>HTML</code> / <code>CSS</code> / <code>JavaScript</code></li>
+                <li>C++ និង Python</li>
+                <li>Responsive Design</li>
+                <li>ជំនាញក្នុង Microsoft Office</li>
+            </ul>
+        </section>
+
+        <section aria-labelledby="exp-title">
+            <h2 id="exp-title" class="section-title">បទពិសោធន៍ / ការសិក្សា</h2>
+
+            <table class="exp-table" aria-describedby="experience-desc">
+                <caption id="experience-desc">សង្ខេបឆ្នាំ ស្ថានភាព និងកន្លែងដែលបានសិក្សា ឬធ្វើការងារ</caption>
+                <thead>
+                    <tr>
+                        <th scope="col">ឆ្នាំ</th>
+                        <th scope="col">ថ្នាក់ផ្ទាល់ / ការសិក្សា</th>
+                        <th scope="col">កន្លែង</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>2022 - បច្ចុប្បន្ន</td>
+                        <td>និស្សិត IT</td>
+                        <td>សាកលវិទ្យាល័យ WiDcy</td>
+                    </tr>
+                    <tr>
+                        <td>2021</td>
+                        <td>IT Support (Senior)</td>
+                        <td>ក្រុមហ៊ុន Technology </td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section aria-labelledby="contact-title">
+            <h2 id="contact-title" class="section-title">ទំនាក់ទំនង</h2>
+
+            <form class="contact" onsubmit="event.preventDefault(); window.alert('ពេលនេះគឺជាឧទាហរណ៍ប៉ុណ្ណោះ — ព័ត៌មានមិនត្រូវបានផ្ញើ។');" aria-label="contact form">
+                <div class="field">
+                    <label for="name">ឈ្មោះ</label>
+                    <input id="name" name="name" type="text" placeholder="បំពេញឈ្មោះរបស់អ្នក" />
+                </div>
+
+                <div class="field">
+                    <label for="email">អ៊ីមែល</label>
+                    <input id="email" name="email" type="email" placeholder="lochsoly1111@mail.com" />
+                </div>
+
+                <div class="field" style="align-items:center;">
+                    <button type="submit" title="ផ្ញើ">ផ្ញើ</button>
+                </div>
+            </form>
+        </section>
+    </main>
+</body>
+</html>

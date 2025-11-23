@@ -1,0 +1,87 @@
+/* a. កំណត់ font-family និង color សម្រាប់ <body> */
+body {
+    font-family: "Battambang", Arial, sans-serif;
+    color: #333;
+    background-color: #f2f2f2;
+
+    /* d. ប្រើ display:flex ដើម្បីរៀបចំប្លង់គេហទំព័រ */
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 20px;
+}
+
+/* កំណត់ប្លង់កណ្តាលសម្រាប់ទំព័រ */
+.container {
+    background-color: white;
+    padding: 20px;
+    margin: 20px;
+    border-radius: 10px;
+    width: 70%;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+/* c. អនុវត្ត Box Model ដោយកំណត់ padding និង margin សម្រាប់ h1, p, និង ul */
+h1, p, ul {
+    margin-bottom: 20px;
+    padding: 10px;
+}
+
+/* h1 មានពណ៌ខៀវ និងកណ្ដាលអក្សរ */
+h1 {
+    text-align: center;
+    color: #0077cc;
+}
+
+/* b. ប្រើ Class Selector សម្រាប់ <ul> និង <table> */
+.skills-list {
+    list-style-type: square;
+    background-color: #eef7ff;
+    padding: 15px;
+    border-radius: 5px;
+}
+
+/* តារាងបទពិសោធន៍ */
+.experience-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+.experience-table th, .experience-table td {
+    border: 1px solid #ccc;
+    padding: 10px;
+    text-align: left;
+}
+
+.experience-table th {
+    background-color: #0077cc;
+    color: white;
+}
+
+/* សម្រាប់ Form */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+input[type="text"],
+input[type="email"] {
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+input[type="submit"] {
+    background-color: #0077cc;
+    color: white;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+input[type="submit"]:hover {
+    background-color: #005fa3;
+}

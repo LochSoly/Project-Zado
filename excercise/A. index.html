@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="km">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ប្រវត្តិរូបសង្ខេប</title>
+    <!-- ប្រសិនបើអ្នកមានឯកសារ CSS សូមដាក់ចូលនៅទីនេះ -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <!-- a. Tag <h1> មួយសម្រាប់ចំណងជើងធំ -->
+        <h1>ប្រវត្តិរូបសង្ខេប</h1>
+
+        <!-- b. Tag <p> មួយសម្រាប់កថាខណ្ឌណែនាំខ្លួន -->
+        <p>
+            សួស្តី! ខ្ញុំឈ្មោះ សូលី។ ខ្ញុំមានចំណាប់អារម្មណ៍ក្នុងការរចនាគេហទំព័រ និងការសិក្សាផ្នែកបច្ចេកវិទ្យា។
+        </p>
+
+        <!-- c. Tag <ul> មួយសម្រាប់រាយបញ្ជីជំនាញ -->
+        <h2>ជំនាញ</h2>
+        <ul class="skills-list">
+            <li>HTML / CSS / JavaScript</li>
+            <li>C++ និង Python</li>
+            <li>Responsive Design</li>
+            <li>ឧបករណ៍ Microsoft Office</li>
+        </ul>
+
+        <!-- d. Tag <table> មួយសម្រាប់បង្ហាញបទពិសោធន៍ការងារ ឬកម្រិតសិក្សា -->
+        <h2>បទពិសោធន៍ / កម្រិតសិក្សា</h2>
+        <table class="experience-table" border="1" cellpadding="8" cellspacing="0">
+            <thead>
+                <tr>
+                    <th>ឆ្នាំ</th>
+                    <th>តំណែង / កម្រិត</th>
+                    <th>កន្លែង</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>2022 - បច្ចុប្បន្ន</td>
+                    <td>និស្សិត IT</td>
+                    <td>សាកលវិទ្យាល័យ XYZ</td>
+                </tr>
+                <tr>
+                    <td>2021</td>
+                    <td>IT Support (អនុវត្ត)</td>
+                    <td>ក្រុមហ៊ុន ABC</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <!-- e. Tag <form> មាន label, input type="text", និង input type="email" -->
+        <h2>ទំនាក់ទំនង</h2>
+        <form action="#" method="post">
+            <label for="name">ឈ្មោះ៖</label>
+            <input type="text" id="name" name="name" placeholder="បញ្ចូលឈ្មោះរបស់អ្នក" required>
+
+            <label for="email">អ៊ីមែល៖</label>
+            <input type="email" id="email" name="email" placeholder="example@mail.com" required>
+
+            <input type="submit" value="ផ្ញើ">
+        </form>
+    </div>
+</body>
+
+</html>

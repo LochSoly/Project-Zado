@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    * {
+        padding: 0;
+        margin: 0;
+        box-sizing: border-box;
+    }
+
+    .container {
+        width: 100%;
+        height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        position: relative;
+    }
+
+    .card {
+        width: 400px;
+        height: 500px;
+        /* background-color: antiquewhite; */
+        perspective: 1000px;
+    }
+
+    .card-inner {
+        width: 100%;
+        height: 100%;
+        position: relative;
+        transform-style: preserve-3d;
+        transition: all 0.3s ease;
+    }
+
+    .front,.back {
+        width: 100%;
+        height: 100%;
+        position: absolute;
+        backface-visibility: hidden;
+        border-radius: 20px;
+        overflow: hidden;
+    }
+    .card:hover .card-inner{
+        transform: rotateY(180deg);
+    }
+    .card:hover .card-inner {
+        transform: rotateY(180deg);
+    }
+    
+    .back{
+        background-color: #48b769;
+        transform: rotateY(180deg);
+    }
+</style>
+
+<body>
+    <div class="container">
+        <div class="card">
+            <div class="card-inner">
+
+                <div class="front">
+                    <img src="https://media.gettyimages.com/id/1458810077/photo/instant-transfer-woman-portrait.jpg?s=612x612&w=gi&k=20&c=VmWQjuF3ABPuSP0535fNa6pgGFmkcZbxDf7ZjcOvqCk="
+                     width="100%" height="100%"   alt="HTML Logo">
+                </div>
+                <div class="back">
+                    <img src="https://media.gettyimages.com/id/1437816897/photo/business-woman-manager-or-human-resources-portrait-for-career-success-company-we-are-hiring.jpg?s=612x612&w=0&k=20&c=tyLvtzutRh22j9GqSGI33Z4HpIwv9vL_MZw_xOE19NQ="
+                      width="100%" height="100%"     alt="">
+                </div>
+            </div>
+        </div>
+    </div>
+    </div>
+</body>
+
+</html>
